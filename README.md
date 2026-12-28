@@ -5,6 +5,8 @@
 
 # BeagleWire - FPGA development cape for the BeagleBone
 
+> **Using a current Debian image?** The setup steps below were written for kernel 4.19. For Debian 13 and the stock 6.18 kernel, see [beaglewire-linux](https://github.com/coaic/beaglewire-linux). The Verilog components and examples here still apply.
+
 - The BeagleWire is an FPGA development platform that has been designed for use with BeagleBone boards. BeagleWire is a cape on which there is an FPGA device - Lattice iCE40HX.
 - The Lattice iCE40 is a family of FPGAs with a minimalistic architecture and very regular structure, designed for low-cost, high-volume consumer and system applications. 
 - The significance of FPGAs is continuously increasing, as they are more and more often used to support ARM processors. BeagleWire does not require external tools (JTAG) and the whole software is Open Source.
